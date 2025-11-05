@@ -1,0 +1,2 @@
+# Analisador de Texto - Projeto Python
+# Não requer bibliotecas externas
